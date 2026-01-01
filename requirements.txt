@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+numpy
+pandas
+torch
+scikit-learn
+python-dotenv
+prometheus-client
